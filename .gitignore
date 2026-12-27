@@ -1,0 +1,15 @@
+# Dependencies & virtual environments (reinstalled via npm install / pip install)
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Generated & working media folders
+raw-videos/
+projects/
+export/
+
+# Environment & OS clutter
+.env
+.DS_Store
+Thumbs.db
